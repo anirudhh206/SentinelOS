@@ -132,4 +132,4 @@ Built with ❤️ by [Your Team Name]
 
 ---
 
-**Making climate resilience accessible to vulnerable communities worldwide.**
+**Making climate resilience accessible to vulnerable communities worldwide.**"# SentinelOS" 
