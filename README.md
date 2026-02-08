@@ -122,14 +122,6 @@ SMS alerts in English and Hindi for maximum reach in India.
 - [ ] Community feedback loop for model improvement
 - [ ] WhatsApp integration for alerts
 
-## 👥 Team
 
-Built with ❤️ by [Your Team Name]
-
-## 📄 License
-
-[Add your license]
-
----
 
 **Making climate resilience accessible to vulnerable communities worldwide.**"# SentinelOS" 
